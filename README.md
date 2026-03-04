@@ -3,8 +3,7 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2512.16909-b31b1b.svg)](https://arxiv.org/abs/2512.16909)
 [![MomaGraph-Bench](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-blue)](https://huggingface.co/datasets/cheryyunl/MomaGraph-Bench)
 [![MomaGraph-R1](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-blue)](https://huggingface.co/cheryyunl/MomaGraph-R1)
-
-<span style="color:#c1121f; font-weight:700;">ICLR 2026 Oral (Top 1%)</span>
+[![ICLR 2026 Oral](https://img.shields.io/badge/ICLR%202026-Oral%20%7C%20Top%201%25-c1121f)](#)
 
 
 <div align="center">
