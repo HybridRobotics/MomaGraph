@@ -1,6 +1,6 @@
 # [MomaGraph <img src="assets/logo.png" alt="MomaGraph Logo" width="50px" style="vertical-align: middle;">: State-Aware Unified Scene Graphs with Vision-Language Models for Embodied Task Planning](/)
 
-[![arXiv](https://img.shields.io/badge/arXiv-Coming%20Soon-b31b1b.svg)](https://arxiv.org/abs/2512.16909)
+[![arXiv](https://img.shields.io/badge/arXiv-2512.16909-b31b1b.svg)](https://arxiv.org/abs/2512.16909)
 [![MomaGraph-Bench](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-blue)](https://huggingface.co/datasets/cheryyunl/MomaGraph-Bench)
 [![MomaGraph-R1](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-blue)](https://huggingface.co/cheryyunl/MomaGraph-R1)
 
