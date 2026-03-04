@@ -52,10 +52,10 @@ python3 eval_direct.py --model_path /path/to/your/model --dataset_name cheryyunl
 ## Citation
 
 ```bibtex
-@article{momagraph2025,
-  title={MomaGraph: State-Aware Unified Scene Graphs with Vision-Language Models for Embodied Task Planning},
-  author={..},
-  journal={arXiv preprint},
-  year={2025}
+@article{ju2025momagraph,
+  title={MomaGraph: State-Aware Unified Scene Graphs with Vision-Language Model for Embodied Task Planning},
+  author={Ju, Yuanchen and Liang, Yongyuan and Wang, Yen-Jen and Gireesh, Nandiraju and Ju, Yuanliang and Lee, Seungjae and Gu, Qiao and Hsieh, Elvis and Huang, Furong and Sreenath, Koushil},
+  journal={International Conference on Learning Representations},
+  year={2026}
 }
 ```
