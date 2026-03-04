@@ -4,6 +4,8 @@
 [![MomaGraph-Bench](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-blue)](https://huggingface.co/datasets/cheryyunl/MomaGraph-Bench)
 [![MomaGraph-R1](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-blue)](https://huggingface.co/cheryyunl/MomaGraph-R1)
 
+<span style="color:#c1121f; font-weight:700;">ICLR 2026 Oral (Top 1%)</span>
+
 
 <div align="center">
   <img src="assets/Teaser.png" alt="MomaGraph Teaser" width="100%">
